@@ -1,0 +1,11 @@
+[
+  {"name": "contract_title", "description": "契約書の名称"},
+  {"name": "party_a", "description": "甲（発注者など）の正式名称"},
+  {"name": "party_b", "description": "乙（受注者など）の正式名称"},
+  {"name": "effective_date", "description": "契約締結日または発効日（YYYY-MM-DD推奨）"},
+  {"name": "start_date", "description": "契約開始日"},
+  {"name": "end_date", "description": "契約終了日"},
+  {"name": "amount", "description": "契約金額（税別/税込の記載があれば含める）"},
+  {"name": "payment_terms", "description": "支払条件"},
+  {"name": "termination_clause", "description": "解除条項の要点"}
+]
